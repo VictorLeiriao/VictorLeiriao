@@ -2,10 +2,10 @@
 
 ### Olá, eu sou o Victor Augusto! 👋
 
-Sou um desenvolvedor focado em construir soluções robustas no Backend e explorando o universo da Web3. Gosto de resolver problemas reais e estou sempre aprimorando meu código.
+Sou um desenvolvedor focado em construir soluções robustas no Backend. Gosto de resolver problemas reais e estou sempre aprimorando meu código.
 
 - 🔭 Trabalhando principalmente com **C#, .NET, Dapper e Entity Framework**.
-- 🌱 Expandindo conhecimentos em **Web3, Solidity e React**, além de **Cloud (Azure e AWS)**.
+- 🌱 Expandindo conhecimentos em **Web3, Solidity e Js**, além de **Cloud (Azure e AWS)**.
 - 💼 Fique à vontade para se conectar comigo no [LinkedIn](https://www.linkedin.com/in/victor-augusto-a90196151/)!
 
 <br>
